@@ -1,0 +1,86 @@
+{
+  "trailingSlash": true,
+  "cleanUrls": false,
+  "redirects": [
+    {
+      "source": "/en/k-beauty-wholesale/",
+      "destination": "/en/korean-wholesale/",
+      "permanent": true
+    },
+    {
+      "source": "/en/us/k-beauty-wholesale/",
+      "destination": "/en/korean-wholesale/",
+      "permanent": true
+    },
+    {
+      "source": "/en/au/k-beauty-wholesale/",
+      "destination": "/en/korean-wholesale/",
+      "permanent": true
+    },
+    {
+      "source": "/en/korean-food-import/",
+      "destination": "/en/korean-wholesale/",
+      "permanent": true
+    },
+    {
+      "source": "/en/us/korean-food-import/",
+      "destination": "/en/korean-wholesale/",
+      "permanent": true
+    },
+    {
+      "source": "/en/au/korean-food-import/",
+      "destination": "/en/korean-wholesale/",
+      "permanent": true
+    },
+    {
+      "source": "/pages/about/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en/pages/about/",
+      "destination": "/en/",
+      "permanent": true
+    },
+    {
+      "source": "/pages/business/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en/pages/business/",
+      "destination": "/en/",
+      "permanent": true
+    },
+    {
+      "source": "/pages/strategy/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en/pages/strategy/",
+      "destination": "/en/",
+      "permanent": true
+    },
+    {
+      "source": "/pages/global/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en/pages/global/",
+      "destination": "/en/",
+      "permanent": true
+    },
+    {
+      "source": "/pages/contact/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en/pages/contact/",
+      "destination": "/en/",
+      "permanent": true
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+/* KORIA landing pages (US/AU sourcing) */
+.lp-hero { background: var(--gradient-hero); color: #fff; padding: 170px 0 100px; }
+.lp-hero .hero-title { color: #fff; max-width: 880px; }
+.lp-crumbs { font-size: .875rem; color: rgba(255,255,255,.65); margin-bottom: 20px; }
+.lp-crumbs a { color: rgba(255,255,255,.85); }
+.lp-lead { font-size: 1.15rem; color: rgba(255,255,255,.82); max-width: 760px; margin: 24px 0 36px; }
+.lp-actions { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
+.lp-center { justify-content: center; }
+.lp-switch { color: rgba(255,255,255,.85); text-decoration: underline; font-size: .95rem; }
+.lp-section { padding: 96px 0; }
+.lp-alt { background: var(--color-bg-alt); }
+.lp-two { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; }
+.lp-list { list-style: none; margin-top: 28px; }
+.lp-list li { padding: 14px 0 14px 28px; border-bottom: 1px solid var(--color-border); position: relative; color: var(--color-text-secondary); }
+.lp-list li::before { content: ""; position: absolute; left: 4px; top: 24px; width: 8px; height: 8px; border-radius: 50%; background: var(--color-accent); }
+.lp-steps { list-style: none; counter-reset: s; margin-top: 28px; }
+.lp-steps li { counter-increment: s; display: grid; grid-template-columns: 40px 1fr; column-gap: 14px; padding: 12px 0; }
+.lp-steps li::before { content: counter(s); grid-row: span 2; width: 32px; height: 32px; border-radius: 50%; background: var(--color-accent); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 600; }
+.lp-steps strong { color: var(--color-text); }
+.lp-steps span { color: var(--color-text-secondary); font-size: .95rem; }
+.lp-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 40px; }
+.lp-grid-3 { grid-template-columns: repeat(3, 1fr); }
+.lp-card, .lp-rule { background: var(--color-bg); border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 28px; box-shadow: var(--shadow-card); }
+.lp-card h3, .lp-rule h3 { font-size: 1.1rem; margin-bottom: 10px; color: var(--color-text); }
+.lp-card p, .lp-rule p { color: var(--color-text-secondary); font-size: .95rem; }
+.lp-note { margin-top: 28px; font-size: .9rem; color: var(--color-text-light); }
+.lp-note a, .lp-more a { color: var(--color-accent-dark); text-decoration: underline; }
+.lp-cta { text-align: center; }
+.lp-cta p { color: var(--color-text-secondary); margin: 16px auto 32px; max-width: 640px; }
+.lp-more { margin-top: 28px !important; font-size: .95rem; }
+.lp-sourcing .business-card a { color: var(--color-accent-dark); font-weight: 600; }
+.faq-item.active .faq-answer { max-height: 600px; }
+@media (max-width: 960px) {
+  .lp-two { grid-template-columns: 1fr; gap: 48px; }
+  .lp-grid, .lp-grid-3 { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 600px) {
+  .lp-hero { padding: 130px 0 72px; }
+  .lp-grid, .lp-grid-3 { grid-template-columns: 1fr; }
+  .lp-section { padding: 72px 0; }
+}
+.lp-country { font-size: 1.35rem; margin: 48px 0 0; color: var(--color-text); scroll-margin-top: 100px; }
+.lp-country + .lp-grid { margin-top: 20px; }
+.lp-hero .lp-actions { gap: 20px; }
+.lp-intro { color: var(--color-text-secondary); max-width: 760px; margin-top: 12px; }
+.lp-sub { margin-top: 72px; font-size: 1.6rem; }
+.lp-regions { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px 48px; margin-top: 40px; }
+.lp-region h3 { font-size: 1rem; color: var(--color-text); margin-bottom: 6px; }
+.lp-region p { color: var(--color-text-secondary); font-size: .9rem; line-height: 1.7; }
+@media (max-width: 760px) { .lp-regions { grid-template-columns: 1fr; } }
