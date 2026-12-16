@@ -388,3 +388,49 @@ function initScrollToTop() {
         });
     });
 }
+
+/**
+ * Sticky contact bar — WhatsApp / Call / Email always visible (2026-12-17)
+ * Buyer inquiries arrive via WhatsApp, so phone and email stay on screen.
+ */
+(function () {
+    function initContactBar() {
+        if (document.getElementById('koria-contact-bar')) return;
+        var style = document.createElement('style');
+        style.textContent =
+            '#koria-contact-bar{position:fixed;left:0;right:0;bottom:0;z-index:9999;display:flex;' +
+            'background:#0b1220;color:#fff;box-shadow:0 -2px 14px rgba(0,0,0,.28);' +
+            'font-family:inherit;font-size:14px;line-height:1.25}' +
+            '#koria-contact-bar a{flex:1;display:flex;flex-direction:column;align-items:center;' +
+            'justify-content:center;gap:1px;padding:9px 4px;color:#fff;text-decoration:none;' +
+            'border-right:1px solid rgba(255,255,255,.14);min-width:0}' +
+            '#koria-contact-bar a:last-child{border-right:none}' +
+            '#koria-contact-bar .kcb-label{font-size:11px;letter-spacing:.06em;text-transform:uppercase;opacity:.75}' +
+            '#koria-contact-bar .kcb-value{font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}' +
+            '#koria-contact-bar a.kcb-wa{background:#128c4a}' +
+            '#koria-contact-bar a:hover{filter:brightness(1.12)}' +
+            '@media (max-width:560px){#koria-contact-bar{font-size:12.5px}' +
+            '#koria-contact-bar .kcb-value{font-size:12.5px}}';
+        document.head.appendChild(style);
+
+        var bar = document.createElement('div');
+        bar.id = 'koria-contact-bar';
+        bar.innerHTML =
+            '<a class="kcb-wa" href="https://wa.me/821021952482" target="_blank" rel="noopener">' +
+            '<span class="kcb-label">WhatsApp</span>' +
+            '<span class="kcb-value">+82-10-2195-2482</span></a>' +
+            '<a href="tel:+821021952482">' +
+            '<span class="kcb-label">Call</span>' +
+            '<span class="kcb-value">+82-10-2195-2482</span></a>' +
+            '<a href="mailto:hoya843@naver.com">' +
+            '<span class="kcb-label">Email</span>' +
+            '<span class="kcb-value">hoya843@naver.com</span></a>';
+        document.body.appendChild(bar);
+        document.body.style.paddingBottom = (bar.offsetHeight || 54) + 'px';
+    }
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initContactBar);
+    } else {
+        initContactBar();
+    }
+})();
