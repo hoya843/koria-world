@@ -8,11 +8,6 @@
       "permanent": true
     },
     {
-      "source": "/en/us/k-beauty-wholesale/",
-      "destination": "/en/korean-wholesale/",
-      "permanent": true
-    },
-    {
       "source": "/en/au/k-beauty-wholesale/",
       "destination": "/en/korean-wholesale/",
       "permanent": true
