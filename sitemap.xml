@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- KORIA — sitemap.xml (Phase 0, 2026-12-10; Phase 1 6 urls added 2026-12-11; Saudi Arabia 2 urls added 2026-12-17; DE/FR/NL 3 urls added 2026-12-17; US/ES 2 urls added 2026-12-21; brand 5 urls 2026-12-21; batch3 6 urls added 2026-12-24; batch4 5 urls added 2026-12-24; batch5 6 urls added 2026-12-24) -->
+<!-- KORIA — sitemap.xml (Phase 0, 2026-12-10; Phase 1 6 urls added 2026-12-11; Saudi Arabia 2 urls added 2026-12-17; DE/FR/NL 3 urls added 2026-12-17; US/ES 2 urls added 2026-12-21; brand 5 urls 2026-12-21; batch3 6 urls added 2026-12-24; batch4 5 urls added 2026-12-24; batch5 6 urls added 2026-12-24; batch6 11 urls added 2026-12-24) -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
@@ -168,10 +168,16 @@
   </url>
 <url>
     <loc>https://koria.world/en/emerging-korean-beauty-brands-wholesale/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://koria.world/ru/koreyskaya-kosmetika-optom/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koria.world/en/emerging-korean-beauty-brands-wholesale/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koria.world/en/emerging-korean-beauty-brands-wholesale/"/>
     <lastmod>2026-12-24</lastmod>
   </url>
 <url>
     <loc>https://koria.world/en/korean-cosmetics-oem-manufacturer/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://koria.world/ru/proizvodstvo-kosmetiki-v-koree/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koria.world/en/korean-cosmetics-oem-manufacturer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koria.world/en/korean-cosmetics-oem-manufacturer/"/>
     <lastmod>2026-12-24</lastmod>
   </url>
 <url>
@@ -190,4 +196,60 @@
     <loc>https://koria.world/en/balkans/k-beauty-wholesale/</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
+<url>
+    <loc>https://koria.world/en/ph/k-beauty-wholesale/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+<url>
+    <loc>https://koria.world/en/my/k-beauty-wholesale/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+<url>
+    <loc>https://koria.world/en/ng/k-beauty-wholesale/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+<url>
+    <loc>https://koria.world/en/za/k-beauty-wholesale/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+<url>
+    <loc>https://koria.world/en/pl/k-beauty-wholesale/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+<url>
+    <loc>https://koria.world/en/in/k-beauty-wholesale/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+<url>
+    <loc>https://koria.world/en/korean-ramen-wholesale/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+<url>
+    <loc>https://koria.world/en/korean-seaweed-wholesale/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+<url>
+    <loc>https://koria.world/en/korean-sauce-wholesale/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+<url>
+    <loc>https://koria.world/ru/koreyskaya-kosmetika-optom/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://koria.world/ru/koreyskaya-kosmetika-optom/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koria.world/en/emerging-korean-beauty-brands-wholesale/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koria.world/en/emerging-korean-beauty-brands-wholesale/"/>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+<url>
+    <loc>https://koria.world/ru/proizvodstvo-kosmetiki-v-koree/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://koria.world/ru/proizvodstvo-kosmetiki-v-koree/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://koria.world/en/korean-cosmetics-oem-manufacturer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://koria.world/en/korean-cosmetics-oem-manufacturer/"/>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url><loc>https://koria.world/es/cosmetica-coreana-al-por-mayor/</loc></url>
+  <url><loc>https://koria.world/es/fabricacion-oem-cosmetica-coreana/</loc></url>
+  <url><loc>https://koria.world/es/mx/cosmetica-coreana-al-por-mayor/</loc></url>
+  <url><loc>https://koria.world/ar/mustahdarat-tajmil-kuriya-biljumla/</loc></url>
+  <url><loc>https://koria.world/ar/tasnee-mustahdarat-tajmil-fi-kurya/</loc></url>
+  <url><loc>https://koria.world/ar/sa/mustahdarat-tajmil-kuriya/</loc></url>
 </urlset>
