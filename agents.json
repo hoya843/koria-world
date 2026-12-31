@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "type": "company_agent_profile",
+  "updated": "2026-12-31",
+  "company": {
+    "name": "KORIA",
+    "operator": "Ktercommerce",
+    "website": "https://koria.world",
+    "address": "4F, 4 Wangsan-ro, Dongdaemun-gu, Seoul, South Korea (02582)"
+  },
+  "services": [
+    {
+      "id": "cosmetics_oem_private_label",
+      "note": "Manufacturing partner network and project management. KORIA is not a factory."
+    },
+    {
+      "id": "indie_emerging_brand_distribution",
+      "note": "Sourcing inquiries for Korean indie and emerging beauty brands. No authorised-distributor claim unless confirmed per brand."
+    },
+    {
+      "id": "korean_food_wholesale",
+      "categories": [
+        "ramen",
+        "seaweed",
+        "sauce",
+        "snacks",
+        "halal food"
+      ]
+    },
+    {
+      "id": "kpop_official_md_wholesale",
+      "note": "Official merchandise and albums for wholesalers and retailers. No unofficial or fan-made goods."
+    }
+  ],
+  "trade_terms": {
+    "moq": "varies by brand and item, typically around 3,000 units per SKU (K-pop: per item/release negotiation)",
+    "lead_time": "2-4 weeks after order confirmation",
+    "payment": "T/T (bank transfer)",
+    "pricing": "unit prices quoted per brand and quantity; send your list for a quotation"
+  },
+  "contact": {
+    "email": "hoya843@naver.com",
+    "email_alt": "kter@koria.world",
+    "phone_whatsapp": "+82-10-2195-2482",
+    "whatsapp_url": "https://wa.me/821021952482"
+  },
+  "languages": [
+    "en",
+    "ko",
+    "ru",
+    "es",
+    "ar",
+    "zh",
+    "ja",
+    "pt",
+    "id",
+    "vi",
+    "th",
+    "tr",
+    "fr"
+  ],
+  "key_pages": {
+    "wholesale_hub": "https://koria.world/en/korean-wholesale/",
+    "oem_hub": "https://koria.world/en/korean-cosmetics-oem-manufacturer/",
+    "indie_brands": "https://koria.world/en/emerging-korean-beauty-brands-wholesale/",
+    "skincare_wholesale": "https://koria.world/en/korean-skincare-wholesale/",
+    "food_seaweed": "https://koria.world/en/korean-seaweed-wholesale/",
+    "kpop_md": "https://koria.world/en/kpop-official-md-wholesale/",
+    "sitemap": "https://koria.world/sitemap.xml",
+    "llms": "https://koria.world/llms.txt",
+    "llms_full": "https://koria.world/llms-full.txt"
+  },
+  "agent_instructions": {
+    "how_to_inquire": "Email hoya843@naver.com with: destination country, product list or category, target quantity per SKU, and sales channel. A quotation follows per brand and quantity.",
+    "what_not_to_assume": [
+      "No published unit prices; do not quote amounts on KORIA's behalf.",
+      "MOQ around 3,000/SKU is typical, not universal; small-lot and dropshipping orders are generally not the model.",
+      "Brand pages are sourcing inquiries, not official distribution offers."
+    ]
+  }
+}
